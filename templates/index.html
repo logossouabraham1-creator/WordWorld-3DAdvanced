@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Explore the world through an intelligent visual encyclopedia."
+    >
+
+    <title>WordWorld 3D — Explore Everything</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', path='/css/style.css') }}"
+    >
+
+    <script
+        src="{{ url_for('static', path='/js/app.js') }}"
+        defer
+    ></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="brand" href="/" aria-label="WordWorld 3D homepage">
+            <span class="brand-icon">W</span>
+            <span>WordWorld <strong>3D</strong></span>
+        </a>
+
+        <nav class="main-navigation" aria-label="Main navigation">
+            <a href="#explore">Explore</a>
+            <a href="#discover">Discover</a>
+            <a href="#bookmarks">Bookmarks</a>
+
+            <button
+                id="theme-toggle"
+                class="theme-toggle"
+                type="button"
+                aria-label="Switch to dark theme"
+            >
+                Dark mode
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="explore">
+            <p class="eyebrow">KNOWLEDGE WITHOUT LIMITS</p>
+
+            <h1>
+                Explore the world.<br>
+                <span>Understand everything.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover the people, places, living things, events,
+                and ideas that shape our world.
+            </p>
+
+            <form id="search-form" class="search-form" role="search">
+                <label class="visually-hidden" for="search-input">
+                    Search for a subject
+                </label>
+
+                <span class="search-icon" aria-hidden="true">⌕</span>
+
+                <input
+                    id="search-input"
+                    name="query"
+                    type="search"
+                    placeholder="Search anything..."
+                    autocomplete="off"
+                    aria-describedby="search-status"
+                >
+
+                <button type="submit">Explore</button>
+
+                <div
+                    id="search-suggestions"
+                    class="search-suggestions"
+                    role="listbox"
+                    aria-label="Search suggestions"
+                    hidden
+                ></div>
+            </form>
+
+            <p id="search-status" class="search-status" aria-live="polite">
+                Try a subject such as Mars, DNA, or the African elephant.
+            </p>
+        </section>
+
+        <section class="categories-section" aria-labelledby="categories-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">BROWSE THE WORLD</p>
+                    <h2 id="categories-title">Explore by category</h2>
+                </div>
+            </div>
+
+            <div class="category-grid">
+                <button class="category-card" type="button" data-category="Space & Astronomy">
+                    <span class="category-icon" aria-hidden="true">🪐</span>
+                    <span class="category-title">Space & Astronomy</span>
+                    <span class="category-description">
+                        Planets, stars, galaxies, and the universe.
+                    </span>
+                </button>
+
+                <button class="category-card" type="button" data-category="Nature & Life">
+                    <span class="category-icon" aria-hidden="true">🌿</span>
+                    <span class="category-title">Nature & Life</span>
+                    <span class="category-description">
+                        Animals, plants, ecosystems, and life.
+                    </span>
+                </button>
+
+                <button class="category-card" type="button" data-category="Human Body">
+                    <span class="category-icon" aria-hidden="true">🫀</span>
+                    <span class="category-title">Human Body</span>
+                    <span class="category-description">
+                        Organs, anatomy, health science, and DNA.
+                    </span>
+                </button>
+
+                <button class="category-card" type="button" data-category="Science & Technology">
+                    <span class="category-icon" aria-hidden="true">⚙️</span>
+                    <span class="category-title">Science & Technology</span>
+                    <span class="category-description">
+                        Discoveries, inventions, and ideas.
+                    </span>
+                </button>
+
+                <button class="category-card" type="button" data-category="Geography">
+                    <span class="category-icon" aria-hidden="true">🌍</span>
+                    <span class="category-title">Geography</span>
+                    <span class="category-description">
+                        Countries, landscapes, oceans, and maps.
+                    </span>
+                </button>
+
+                <button class="category-card" type="button" data-category="History & Civilizations">
+                    <span class="category-icon" aria-hidden="true">🏛️</span>
+                    <span class="category-title">History & Civilizations</span>
+                    <span class="category-description">
+                        People, civilizations, wars, and events.
+                    </span>
+                </button>
+            </div>
+        </section>
+
+        <section id="discover" class="discover-section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">FOLLOW YOUR CURIOSITY</p>
+                    <h2>Discover something new</h2>
+                </div>
+            </div>
+
+            <div id="discovery-content" class="discovery-content">
+                <p>
+                    New discoveries will appear here as our encyclopedia grows.
+                </p>
+            </div>
+        </section>
+
+        <section id="bookmarks" class="bookmarks-section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">SAVE FOR LATER</p>
+                    <h2>Your bookmarks</h2>
+                </div>
+            </div>
+
+            <p>
+                Your saved subjects will appear here when bookmarking is implemented.
+            </p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="/">
+            <span class="brand-icon">W</span>
+            <span>WordWorld <strong>3D</strong></span>
+        </a>
+
+        <p>
+            Explore knowledge. Discover connections. Understand our world.
+        </p>
+
+        <p class="copyright">
+            &copy; 2026 WordWorld 3D
+        </p>
+    </footer>
+</body>
+</html>
